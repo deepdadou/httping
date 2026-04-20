@@ -1,0 +1,36 @@
+{
+  "name": "@mazhu/httping",
+  "version": "1.0.0",
+  "description": "比 curl 更友好的 HTTP 调试 CLI，支持彩色输出和历史记录",
+  "main": "src/index.js",
+  "bin": {
+    "httping": "./bin/httping"
+  },
+  "scripts": {
+    "start": "node ./bin/httping",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "http",
+    "cli",
+    "debugging",
+    "api",
+    "curl",
+    "colorful"
+  ],
+  "author": "Mike Wang <mazhu@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/httping"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "conf": "^12.0.0",
+    "ora": "^8.0.1"
+  }
+}
